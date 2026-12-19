@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Liv Merima//Masterclass//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:casual-to-committed-20270111@livmerima.ca
+DTSTAMP:20261219T050000Z
+DTSTART:20270111T010000Z
+DTEND:20270111T023000Z
+SUMMARY:The Dating Plan to Go From Casual to Committed with Liv Merima
+DESCRIPTION:Free live masterclass with Liv Merima. Your join link is in your email.
+LOCATION:Online
+BEGIN:VALARM
+TRIGGER:-PT1H
+ACTION:DISPLAY
+DESCRIPTION:Masterclass starts in 1 hour
+END:VALARM
+END:VEVENT
+END:VCALENDAR
