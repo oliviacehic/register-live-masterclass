@@ -44,6 +44,9 @@ h1{font-size:clamp(48px,7vw,84px);line-height:1;margin-top:14px}
 .steps span{color:var(--muted);font-size:15px}
 .sign{margin-top:48px;font:italic 30px/1.2 var(--serif);color:var(--gold1)}
 .sign small{display:block;font:500 14px/1.6 Inter,sans-serif;color:var(--muted);margin-bottom:6px}
+.wa{margin:44px 0 0;padding:36px 28px;border:1px solid rgba(247,222,194,.35);border-radius:22px;background:linear-gradient(160deg,rgba(120,30,55,.55),rgba(30,8,14,.7))}
+.wa h2{font-size:clamp(34px,5vw,46px);line-height:1.05;margin-top:12px}
+.wa p{color:var(--muted);font-size:16px;max-width:480px;margin:14px auto 24px}
 footer{text-align:center;color:var(--soft);font-size:13px;padding:30px 24px 50px}
 @media(max-width:600px){.logo .lb{font-size:11px;letter-spacing:.3em}.logo .lh{font-size:38px}main{padding-top:44px}.steps li{padding:22px 20px}.cal .btn{flex:1 1 100%}}
 </style>
@@ -60,7 +63,13 @@ footer{text-align:center;color:var(--soft);font-size:13px;padding:30px 24px 50px
     <a class="btn" id="gcal" target="_blank" rel="noopener">Add to Google Calendar</a>
     <button class="btn ghost" id="ics" type="button">Apple / Outlook calendar</button>
   </div>
-  <ol class="steps">
+  <div class="wa">
+<div class="eyebrow">Don't skip this step</div>
+<h2>Join the <em>WhatsApp group</em></h2>
+<p>This is where I'll send your reminders, the live link and little extras before class. Tap below to request to join and I'll let you in.</p>
+<a class="btn" href="https://chat.whatsapp.com/Bv7sKzZZUvpDNUi04fjZM0" target="_blank" rel="noopener">Join the WhatsApp group</a>
+</div>
+<ol class="steps">
     <li><div class="n">1</div><div><b>Check your email</b><span>Your join link is on its way. If you don't see it in a few minutes, check your spam or promotions folder.</span></div></li>
     <li><div class="n">2</div><div><b>Add it to your calendar</b><span>Free seats are live only, so save the date now so you don't miss it.</span></div></li>
     <li><div class="n">3</div><div><b>Have a notebook and pen ready</b><span>Come ready to take notes. This is the class that changes how you date.</span></div></li>
